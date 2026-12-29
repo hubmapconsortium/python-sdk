@@ -56,12 +56,12 @@ This code contains:
 
 **entity.py** Contains the Entity class. This is the base class for the Donor, Dataset, Upload, Collection, and Sample classes
 
-**entitysdk.py** This file contains the primary methods used to interface with the Entity Api. These methods are part of the EntitySdk class. An instance of this class is needed to use the various methods in this class. For a detailed breakdown of the various methods within entitysdk.py, visit <a href="https://api.docs.hubmapconsortium.org">api.docs.hubmapconsortium.org</a>  
+**entitysdk.py** provides the `EntitySdk` class for working with the [Entity API](https://docs.hubmapconsortium.org/apis#entity-api).
 
 **sample.py** Contains the Sample class. This is used for creation and modification of Sample objects.
 
 **sdk_helper.py** This helper function contains various functions used frequently throughout the sdk. These include make_entity() and make_request()
 
-**searchsdk.py** This file contains the primary methods used to interface with the Search Api. These methods are part of the EntitySdk class. An instance of this class is needed to use the various methods in this class. For a detailed breakdown of the various methods within searchsdk.py, visit <a href="https://api.docs.hubmapconsortium.org">api.docs.hubmapconsortium.org</a>  
+**searchsdk.py** provides the `SearchSdk` class for working with the [Search & Index API](https://docs.hubmapconsortium.org/apis#search--index-api).
 
 **upload.py** Contains the Upload class. This is used for creation and modification of Upload objects.
